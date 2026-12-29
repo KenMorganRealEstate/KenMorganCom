@@ -1546,3 +1546,92 @@ img { max-width: 100%; display: block; }
   background: #bef264;
   box-shadow: 0 12px 34px rgba(163, 230, 53, 0.42);
 }
+
+/* Top Cheeky Real Estate Ribbon (Above the Fold!) */
+.oops-bar {
+  position: relative;
+  z-index: 95;
+  margin-top: 78px;
+  background:
+    linear-gradient(90deg, #0b1426 0%, #101d35 55%, #0c1729 100%);
+  border-bottom: 2px solid #a3e635;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+}
+.oops-bar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  padding: 0.7rem 0;
+}
+.oops-left {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex: 1;
+  min-width: 240px;
+}
+.oops-logo-pill {
+  background: #fff;
+  padding: 0.25rem 0.55rem;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.35);
+}
+.oops-logo-pill img {
+  height: 28px;
+  width: auto;
+  display: block;
+}
+.oops-text {
+  font-size: 0.88rem;
+  color: rgba(247, 244, 236, 0.92);
+  line-height: 1.35;
+}
+.oops-text strong { color: #bef264; }
+.oops-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.48rem 1rem;
+  border-radius: 999px;
+  background: #a3e635;
+  color: #0b1320 !important;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  flex-shrink: 0;
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+.oops-cta:hover { background: #bef264; transform: translateY(-1px); }
+
+/* Adjust Home Hero top padding since .oops-bar sits above it */
+.hero-with-oops {
+  min-height: calc(92vh - 54px);
+  padding: 4.5rem 0 4.5rem;
+}
+
+.realtor-logo-frame {
+  background: #fff;
+  padding: 0.65rem 1rem;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 0.85rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+}
+.realtor-logo-frame img {
+  height: 44px;
+  width: auto;
+  display: block;
+}
+
+@media (max-width: 780px) {
+  .hero-with-oops { min-height: auto; padding: 3rem 0 3.25rem; }
+  .oops-bar-inner { justify-content: center; text-align: center; }
+  .oops-left { justify-content: center; }
+}
