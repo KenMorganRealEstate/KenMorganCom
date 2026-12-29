@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://kenmorgan.com/contact/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Lora:ital,wght@0,500;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,500;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/styles.css" />
 </head>
 <body>
@@ -42,7 +42,9 @@
 
   <main>
     <section class="hero hero-compact">
-      <div class="container">
+      <div class="hero-bg" style="background-image:url('../assets/images/contact-mic.jpg');" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content">
         <div class="hero-eyebrow">Direct Studio Booking</div>
         <h1 class="hero-title">Contact <em>Ken Morgan</em></h1>
         <p class="hero-sub">Get moving forward on your latest commercial, narration, or character project.</p>
@@ -51,7 +53,7 @@
 
     <section class="section">
       <div class="container">
-        <div class="grid-2">
+        <div class="grid-2 reveal">
           <div class="contact-tile">
             <div class="label">Phone</div>
             <div class="value"><a href="tel:9056301225">905-630-1225</a></div>
@@ -66,11 +68,51 @@
 
     <section class="section section-alt" id="inquiry">
       <div class="container">
-        <div class="section-label">Let's Get Started!</div>
-        <h2 class="section-title">Project Inquiry Form</h2>
-        <p class="section-lead">Share your script type, estimated length, and deadline — I'll get back to you promptly.</p>
-        <div class="form-shell">
-          <iframe title="Voiceover Project Inquiry Form" src="https://docs.google.com/forms/d/e/1FAIpQLSfiaOR57oGdkB_xwvV6b6dVtw3uYlak2yKOoX4JbJ4eGzjkMg/viewform?embedded=true" loading="lazy">Loading…</iframe>
+        <div class="reveal">
+          <div class="section-label">Let's Get Started!</div>
+          <h2 class="section-title">Project Inquiry Form</h2>
+          <p class="section-lead">Share your script type, estimated length, and deadline — I'll get back to you promptly.</p>
+        </div>
+        <div class="studio-form-card reveal">
+          <form data-web3form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="f49c102d-c402-40bc-9cdf-d592be34ce68" />
+            <input type="hidden" name="subject" value="New Voiceover Inquiry — kenmorgan.com (Contact)" />
+            <input type="hidden" name="from_name" value="Ken Morgan Voiceover Website" />
+            <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
+            <div class="studio-form-grid">
+              <div class="field">
+                <label for="cnt-name">Your Name *</label>
+                <input id="cnt-name" name="name" type="text" required placeholder="Jane Producer" />
+              </div>
+              <div class="field">
+                <label for="cnt-email">Email *</label>
+                <input id="cnt-email" name="email" type="email" required placeholder="jane@studio.com" />
+              </div>
+              <div class="field">
+                <label for="cnt-phone">Phone (Optional)</label>
+                <input id="cnt-phone" name="phone" type="tel" placeholder="905-555-0199" />
+              </div>
+              <div class="field">
+                <label for="cnt-type">Project Type</label>
+                <select id="cnt-type" name="project_type">
+                  <option value="Commercial (TV / Radio / Web)">Commercial (TV / Radio / Web)</option>
+                  <option value="Character / Animation / Gaming">Character / Animation / Gaming</option>
+                  <option value="Narration / Corporate / Explainer">Narration / Corporate / Explainer</option>
+                  <option value="Custom Audition Request">Custom Audition Request</option>
+                  <option value="Other / Just Saying Hi">Other / Just Saying Hi</option>
+                </select>
+              </div>
+              <div class="field field-full">
+                <label for="cnt-msg">Project Details / Deadline *</label>
+                <textarea id="cnt-msg" name="message" required placeholder="Tell me about the script, vibe, target voice, and deadline…"></textarea>
+              </div>
+              <div class="field-full">
+                <button class="btn btn-primary" type="submit">Send Inquiry to Ken →</button>
+                <div class="form-status" data-form-status role="status" aria-live="polite"></div>
+                <p class="form-note">Direct inbox delivery to ken@kenmorgan.com — no third-party ad networks, no spam.</p>
+              </div>
+            </div>
+          </form>
         </div>
       </div>
     </section>

@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://kenmorgan.com/voices/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Lora:ital,wght@0,500;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,500;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/styles.css" />
 </head>
 <body>
@@ -42,7 +42,9 @@
 
   <main>
     <section class="hero hero-compact">
-      <div class="container">
+      <div class="hero-bg" style="background-image:url('../assets/images/waveform-banner.jpg');" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content">
         <div class="hero-eyebrow">Audio &amp; Video Reel</div>
         <h1 class="hero-title">a small <em>sampling...</em></h1>
         <p class="hero-sub">From retro retail spots to high-energy character reads and video game roles — hit play below.</p>
@@ -51,35 +53,45 @@
 
     <section class="section">
       <div class="container">
-        <div class="section-label">Featured Audio</div>
-        <h2 class="section-title">Character Demo</h2>
-        <div class="audio-card" data-audio-player>
-          <audio preload="metadata" src="https://github.com/Lethalfirestorm/my-audio/raw/refs/heads/main/Original%20Demotape.mp3"></audio>
-          <div class="audio-top">
-            <div class="audio-meta">
-              <h3>Listen Now! — Original Demotape</h3>
-              <p>Commercial, Character &amp; Promo Voices · MP3</p>
-            </div>
-            <div class="waveform paused" data-wave aria-hidden="true" style="margin:0;height:32px;">
-              <span style="height:40%;animation-delay:0.0s"></span>
-              <span style="height:85%;animation-delay:0.15s"></span>
-              <span style="height:55%;animation-delay:0.3s"></span>
-              <span style="height:100%;animation-delay:0.1s"></span>
-              <span style="height:65%;animation-delay:0.25s"></span>
-              <span style="height:90%;animation-delay:0.4s"></span>
-              <span style="height:45%;animation-delay:0.2s"></span>
-              <span style="height:75%;animation-delay:0.35s"></span>
-              <span style="height:60%;animation-delay:0.5s"></span>
-              <span style="height:95%;animation-delay:0.22s"></span>
-            </div>
+        <div class="reveal">
+          <div class="section-label">Featured Audio</div>
+          <h2 class="section-title">Character Demo</h2>
+        </div>
+        <div class="demo-split reveal">
+          <div class="country-still">
+            <img src="../assets/images/classic/country-style-cup.jpg" alt="Classic Country Style Turn Up a Winner coffee cup mascot commercial" loading="lazy" />
+            <div class="country-still-cap">Classic Commercial — Country Style</div>
           </div>
-          <div class="audio-controls">
-            <button class="play-btn" type="button" data-play aria-label="Play audio">▶</button>
-            <div class="audio-track">
-              <input class="seek-bar" type="range" min="0" max="100" value="0" data-seek aria-label="Seek audio position" />
-              <div class="audio-times">
-                <span data-current>0:00</span>
-                <span data-duration>--:--</span>
+          <div class="audio-card" data-audio-player>
+            <audio preload="metadata" src="https://github.com/Lethalfirestorm/my-audio/raw/refs/heads/main/Original%20Demotape.mp3"></audio>
+            <div class="audio-top">
+              <div class="audio-meta">
+                <h3>Listen Now! — Original Demotape</h3>
+                <p>Commercial, Character &amp; Promo Voices · MP3</p>
+              </div>
+              <div class="waveform paused" data-wave aria-hidden="true">
+                <span style="height:40%;animation-delay:0.0s"></span>
+                <span style="height:85%;animation-delay:0.15s"></span>
+                <span style="height:55%;animation-delay:0.3s"></span>
+                <span style="height:100%;animation-delay:0.1s"></span>
+                <span style="height:65%;animation-delay:0.25s"></span>
+                <span style="height:90%;animation-delay:0.4s"></span>
+                <span style="height:45%;animation-delay:0.2s"></span>
+                <span style="height:75%;animation-delay:0.35s"></span>
+                <span style="height:60%;animation-delay:0.5s"></span>
+                <span style="height:95%;animation-delay:0.22s"></span>
+                <span style="height:42%;animation-delay:0.32s"></span>
+                <span style="height:72%;animation-delay:0.18s"></span>
+              </div>
+            </div>
+            <div class="audio-controls">
+              <button class="play-btn" type="button" data-play aria-label="Play audio">▶</button>
+              <div class="audio-track">
+                <input class="seek-bar" type="range" min="0" max="100" value="0" data-seek aria-label="Seek audio position" />
+                <div class="audio-times">
+                  <span data-current>0:00</span>
+                  <span data-duration>--:--</span>
+                </div>
               </div>
             </div>
           </div>
@@ -89,47 +101,55 @@
 
     <section class="section section-alt">
       <div class="container">
-        <div class="section-label">On Screen &amp; On Air</div>
-        <h2 class="section-title">Featured Video Samples</h2>
+        <div class="reveal">
+          <div class="section-label">On Screen &amp; On Air</div>
+          <h2 class="section-title">Featured Video Samples</h2>
+        </div>
         <div class="grid-2">
-          <div class="video-card">
+          <div class="video-card reveal">
             <div class="video-wrap">
-              <iframe src="https://www.youtube-nocookie.com/embed/5vygf4NTIHQ" title="Ken Morgan Voice Sample 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <iframe src="https://www.youtube-nocookie.com/embed/5vygf4NTIHQ" title="RAD 2.0 Radio Controlled Robot — Ken Morgan" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
-            <div class="video-caption"><strong>Featured Sample 01</strong><span>YouTube</span></div>
+            <div class="video-caption"><strong>RAD 2.0 Radio Controlled Robot</strong><span class="video-badge">Commercial</span></div>
           </div>
-          <div class="video-card">
+          <div class="video-card reveal reveal-delay-1">
             <div class="video-wrap">
-              <iframe src="https://www.youtube-nocookie.com/embed/m23a8xDqj7A" title="Ken Morgan Voice Sample 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <iframe src="https://www.youtube-nocookie.com/embed/m23a8xDqj7A" title="Country Style — Ken Morgan" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
-            <div class="video-caption"><strong>Featured Sample 02</strong><span>YouTube</span></div>
+            <div class="video-caption"><strong>Country Style — Turn Up a Winner!</strong><span class="video-badge">Commercial</span></div>
           </div>
-          <div class="video-card">
+          <div class="video-card reveal">
             <div class="video-wrap">
-              <iframe src="https://www.youtube-nocookie.com/embed/5WHuX4tDhUI" title="Ken Morgan Voice Sample 3" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <iframe src="https://www.youtube-nocookie.com/embed/5WHuX4tDhUI" title="Laser Challenge Radar Extreme — Ken Morgan" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
-            <div class="video-caption"><strong>Featured Sample 03</strong><span>YouTube</span></div>
+            <div class="video-caption"><strong>Laser Challenge: Radar Extreme</strong><span class="video-badge">Commercial</span></div>
           </div>
-          <div class="video-card">
+          <div class="video-card reveal reveal-delay-1">
             <div class="video-wrap">
-              <iframe src="https://www.youtube-nocookie.com/embed/Yyz2XTMQ2O4" title="Ken Morgan Voice Sample 4" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <iframe src="https://www.youtube-nocookie.com/embed/Yyz2XTMQ2O4" title="Arcadia Deer Hunter — Ken Morgan" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
-            <div class="video-caption"><strong>Featured Sample 04</strong><span>YouTube</span></div>
+            <div class="video-caption"><strong>Arcadia Deer Hunter</strong><span class="video-badge">Promo</span></div>
           </div>
-          <div class="video-card">
+          <div class="video-card reveal">
             <div class="video-wrap">
-              <iframe src="https://www.youtube-nocookie.com/embed/yOihmzUdYNU?start=29" title="Ken Morgan Voice Sample 5" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <iframe src="https://www.youtube-nocookie.com/embed/yOihmzUdYNU?start=29" title="Two Worlds II — Dragon Boots" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
-            <div class="video-caption"><strong>Featured Sample 05</strong><span>Starts at 0:29</span></div>
+            <div class="video-caption"><strong>Two Worlds II — Dragon Boots</strong><span class="video-badge">Game · 0:29</span></div>
           </div>
-          <div class="video-card">
+          <div class="video-card reveal reveal-delay-1">
             <div class="video-wrap">
-              <iframe src="https://www.youtube-nocookie.com/embed/VrPW4sjezxs?start=628" title="Ken Morgan Voice Sample 6" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <iframe src="https://www.youtube-nocookie.com/embed/VrPW4sjezxs?start=628" title="Two Worlds II — Featured Gameplay" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
-            <div class="video-caption"><strong>Featured Sample 06</strong><span>Starts at 10:28</span></div>
+            <div class="video-caption"><strong>Two Worlds II — Gameplay</strong><span class="video-badge">Game · 10:28</span></div>
+          </div>
+          <div class="video-card reveal">
+            <div class="video-wrap">
+              <iframe src="https://www.youtube-nocookie.com/embed/VMAepeUecDw" title="ZAP IT Blasters — Ken Morgan" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            <div class="video-caption"><strong>ZAP IT Blasters</strong><span class="video-badge">Commercial</span></div>
           </div>
         </div>
-        <div style="margin-top:2.25rem;text-align:center;">
+        <div style="margin-top:2.75rem;text-align:center;" class="reveal">
           <a class="btn btn-primary" href="../contact/">Need a Custom Read? Book Ken →</a>
         </div>
       </div>

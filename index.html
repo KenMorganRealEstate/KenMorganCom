@@ -10,9 +10,10 @@
   <meta property="og:description" content="28+ years of commercial, character, and gaming voiceover talent. Listen to demos and book your project today." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kenmorgan.com/" />
+  <meta property="og:image" content="https://kenmorgan.com/assets/images/hero-mic.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Lora:ital,wght@0,500;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,500;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
@@ -46,46 +47,75 @@
 
   <main>
     <section class="hero">
-      <div class="container">
-        <div class="hero-eyebrow">Studio Ready · 28+ Years Behind the Mic</div>
+      <div class="hero-bg" style="background-image:url('assets/images/hero-mic.jpg');" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="on-air-pill"><span class="on-air-dot" aria-hidden="true"></span> On Air · Broadcast Ready</div>
         <h1 class="hero-title">...are you hearing <em>voices?</em></h1>
         <p class="hero-sub">28 Years! Experience the Ken Morgan difference — from soft sell to hard sell, corporate narration to character voices trusted by PlayStation, GM, The Home Depot, and more.</p>
         <div class="btn-row">
-          <a class="btn btn-primary" href="voices/">▶ Listen to Demos</a>
-          <a class="btn btn-ghost" href="#book">Start a Project</a>
+          <a class="btn btn-primary" href="voices/">▶ Watch &amp; Hear Demos</a>
+          <a class="btn btn-glass" href="#book">Start a Project</a>
         </div>
-        <div class="waveform" aria-hidden="true">
-          <span style="height:22%;animation-delay:0.0s"></span>
-          <span style="height:55%;animation-delay:0.1s"></span>
-          <span style="height:82%;animation-delay:0.2s"></span>
-          <span style="height:40%;animation-delay:0.3s"></span>
-          <span style="height:95%;animation-delay:0.15s"></span>
-          <span style="height:68%;animation-delay:0.4s"></span>
-          <span style="height:35%;animation-delay:0.25s"></span>
-          <span style="height:88%;animation-delay:0.5s"></span>
-          <span style="height:60%;animation-delay:0.35s"></span>
-          <span style="height:98%;animation-delay:0.05s"></span>
-          <span style="height:48%;animation-delay:0.45s"></span>
-          <span style="height:75%;animation-delay:0.22s"></span>
-          <span style="height:30%;animation-delay:0.55s"></span>
-          <span style="height:80%;animation-delay:0.18s"></span>
-          <span style="height:52%;animation-delay:0.38s"></span>
-          <span style="height:90%;animation-delay:0.12s"></span>
-          <span style="height:42%;animation-delay:0.48s"></span>
-          <span style="height:66%;animation-delay:0.28s"></span>
-          <span style="height:28%;animation-delay:0.6s"></span>
-          <span style="height:78%;animation-delay:0.33s"></span>
-          <span style="height:50%;animation-delay:0.14s"></span>
-          <span style="height:85%;animation-delay:0.42s"></span>
-          <span style="height:36%;animation-delay:0.24s"></span>
-          <span style="height:62%;animation-delay:0.52s"></span>
+        <div class="hero-audio-dock" data-audio-player>
+          <audio preload="metadata" src="https://github.com/Lethalfirestorm/my-audio/raw/refs/heads/main/Original%20Demotape.mp3"></audio>
+          <button class="dock-play" type="button" data-play aria-label="Play Character Demo">▶</button>
+          <div class="dock-info">
+            <div class="dock-title">Instant Listen — Original Character Demotape</div>
+            <div class="dock-sub"><span data-current>0:00</span> / <span data-duration>MP3</span> · Commercial &amp; Character Reel</div>
+            <input class="seek-bar" type="range" min="0" max="100" value="0" data-seek aria-label="Seek demo audio" style="margin-top:4px;height:4px;" />
+          </div>
+          <a class="dock-dl" href="https://github.com/Lethalfirestorm/my-audio/raw/refs/heads/main/Original%20Demotape.mp3" download>↓ MP3</a>
+        </div>
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-num">28+ Years</div>
+            <div class="kpi-label">Behind the Microphone</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-num">12+ Brands</div>
+            <div class="kpi-label">National &amp; Gaming Credits</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-num">All Ranges</div>
+            <div class="kpi-label">Commercial · Character · Game</div>
+          </div>
         </div>
       </div>
     </section>
 
+    <div class="marquee-band" aria-label="Selected client credits">
+      <div class="marquee-track">
+        <span class="marquee-item">PlayStation</span>
+        <span class="marquee-item">Xbox 360</span>
+        <span class="marquee-item">General Motors</span>
+        <span class="marquee-item">The Home Depot</span>
+        <span class="marquee-item">Benjamin Moore</span>
+        <span class="marquee-item">Zellers</span>
+        <span class="marquee-item">Country Style</span>
+        <span class="marquee-item">Toymax</span>
+        <span class="marquee-item">TopWare Interactive</span>
+        <span class="marquee-item">SouthPeak Games</span>
+        <span class="marquee-item">The Dark Eye: Drakensang</span>
+        <span class="marquee-item">Two Worlds II</span>
+        <span class="marquee-item">PlayStation</span>
+        <span class="marquee-item">Xbox 360</span>
+        <span class="marquee-item">General Motors</span>
+        <span class="marquee-item">The Home Depot</span>
+        <span class="marquee-item">Benjamin Moore</span>
+        <span class="marquee-item">Zellers</span>
+        <span class="marquee-item">Country Style</span>
+        <span class="marquee-item">Toymax</span>
+        <span class="marquee-item">TopWare Interactive</span>
+        <span class="marquee-item">SouthPeak Games</span>
+        <span class="marquee-item">The Dark Eye: Drakensang</span>
+        <span class="marquee-item">Two Worlds II</span>
+      </div>
+    </div>
+
     <section class="section">
       <div class="container">
-        <div class="announcement">
+        <div class="announcement reveal has-bg-texture" style="--bg-img:url('../images/waveform-banner.jpg');">
           <h2>The Most Important Announcement in the Course of Human History!</h2>
           <p>Voice Samples Now Available!</p>
           <a class="btn btn-primary" href="voices/">Go To The Voices! →</a>
@@ -95,26 +125,52 @@
 
     <section class="section section-alt">
       <div class="container">
-        <div class="section-label">Explore</div>
-        <h2 class="section-title">Everything You Need to Cast Your Next Project</h2>
+        <div class="reveal">
+          <div class="section-label">Explore the Studio</div>
+          <h2 class="section-title">Everything You Need to Cast Your Next Project</h2>
+          <p class="section-lead">Stream the demos, read the deck-building origin story, or book directly with Ken Morgan.</p>
+        </div>
         <div class="grid-3">
-          <a class="card" href="history/">
-            <div class="card-icon" aria-hidden="true">📜</div>
-            <h3>A Brief History</h3>
-            <p>From building a backyard deck one hot July afternoon to voicing major Canadian, U.S., and international commercials and video games.</p>
-            <span class="card-link">Read the Story →</span>
+          <a class="showcase-card reveal reveal-delay-1" href="history/">
+            <div class="showcase-media">
+              <img src="assets/images/classic/ken-cigar-hat.jpg" alt="Ken Morgan in a straw hat and cigar outside during his legendary deck-building origin story" style="object-position:center 18%;" loading="lazy" />
+            </div>
+            <div class="showcase-body">
+              <span class="photo-card-tag" style="align-self:flex-start;">Origin Story</span>
+              <div class="showcase-head">
+                <h3>A Brief History</h3>
+                <img class="undies-mini" src="assets/images/classic/brief-history-undies.png" alt="Cartoon briefs gag icon" loading="lazy" />
+              </div>
+              <p>From building a backyard deck one hot July afternoon to voicing major commercials and video games.</p>
+              <span class="photo-card-cta" style="margin-top:auto;">Read the Story →</span>
+            </div>
           </a>
-          <a class="card" href="voices/">
-            <div class="card-icon" aria-hidden="true">🎙️</div>
-            <h3>Go To The Voices!</h3>
-            <p>Stream the original Character Demo MP3 and watch six featured commercial and character spots right on the page.</p>
-            <span class="card-link">Hear the Demos →</span>
+          <a class="showcase-card reveal reveal-delay-2" href="voices/">
+            <div class="showcase-media">
+              <img src="assets/images/voices-card.jpg" alt="Glowing broadcast mixing console faders and LED meters" style="object-position:center;" loading="lazy" />
+            </div>
+            <div class="showcase-body">
+              <span class="photo-card-tag" style="align-self:flex-start;">Audio &amp; Video</span>
+              <div class="showcase-head">
+                <h3>Go To The Voices!</h3>
+                <img class="waveform-mini" src="assets/images/classic/waveform.gif" alt="Animated audio waveform" loading="lazy" />
+              </div>
+              <p>Stream the original Character Demo MP3 and watch seven featured commercial and character spots.</p>
+              <span class="photo-card-cta" style="margin-top:auto;">Hear the Demos →</span>
+            </div>
           </a>
-          <a class="card" href="contact/">
-            <div class="card-icon" aria-hidden="true">📞</div>
-            <h3>Book Ken Morgan</h3>
-            <p>Call directly at 905-630-1225, email ken@kenmorgan.com, or send your script and timeline below to get moving forward.</p>
-            <span class="card-link">Get In Touch →</span>
+          <a class="showcase-card reveal reveal-delay-3" href="contact/">
+            <div class="showcase-media">
+              <img src="assets/images/classic/ken-booth-action.jpg" alt="Ken Morgan delivering an animated voiceover take in his wooden vocal booth" style="object-position:right center;" loading="lazy" />
+            </div>
+            <div class="showcase-body">
+              <span class="photo-card-tag" style="align-self:flex-start;">Direct Booking</span>
+              <div class="showcase-head">
+                <h3>Book Ken Morgan</h3>
+              </div>
+              <p>Call 905-630-1225, email ken@kenmorgan.com, or drop your script details in the inquiry form.</p>
+              <span class="photo-card-cta" style="margin-top:auto;">Get In Touch →</span>
+            </div>
           </a>
         </div>
       </div>
@@ -122,25 +178,31 @@
 
     <section class="section">
       <div class="container">
-        <div class="section-label">Quick Listen</div>
-        <h2 class="section-title">Character Demo</h2>
-        <p class="section-lead">Hit play for a rapid-fire sampling of Ken's vocal range — commercials, characters, and everything in between.</p>
-        <div class="audio-card" data-audio-player>
+        <div class="reveal">
+          <div class="section-label">Quick Listen</div>
+          <h2 class="section-title">Character Demo</h2>
+          <p class="section-lead">Hit play for a rapid-fire sampling of Ken's vocal range — commercials, characters, and everything in between.</p>
+        </div>
+        <div class="audio-card reveal" data-audio-player>
           <audio preload="metadata" src="https://github.com/Lethalfirestorm/my-audio/raw/refs/heads/main/Original%20Demotape.mp3"></audio>
           <div class="audio-top">
             <div class="audio-meta">
               <h3>Listen Now — Original Character Demotape</h3>
               <p>Ken Morgan · Commercial &amp; Character Voice Reel (MP3)</p>
             </div>
-            <div class="waveform paused" data-wave aria-hidden="true" style="margin:0;height:30px;">
-              <span style="height:40%;animation-delay:0.0s"></span>
-              <span style="height:85%;animation-delay:0.15s"></span>
-              <span style="height:55%;animation-delay:0.3s"></span>
+            <div class="waveform paused" data-wave aria-hidden="true">
+              <span style="height:36%;animation-delay:0.0s"></span>
+              <span style="height:82%;animation-delay:0.15s"></span>
+              <span style="height:54%;animation-delay:0.3s"></span>
               <span style="height:100%;animation-delay:0.1s"></span>
-              <span style="height:65%;animation-delay:0.25s"></span>
-              <span style="height:90%;animation-delay:0.4s"></span>
-              <span style="height:45%;animation-delay:0.2s"></span>
-              <span style="height:75%;animation-delay:0.35s"></span>
+              <span style="height:64%;animation-delay:0.25s"></span>
+              <span style="height:92%;animation-delay:0.4s"></span>
+              <span style="height:44%;animation-delay:0.2s"></span>
+              <span style="height:78%;animation-delay:0.35s"></span>
+              <span style="height:58%;animation-delay:0.48s"></span>
+              <span style="height:88%;animation-delay:0.18s"></span>
+              <span style="height:40%;animation-delay:0.52s"></span>
+              <span style="height:72%;animation-delay:0.28s"></span>
             </div>
           </div>
           <div class="audio-controls">
@@ -154,40 +216,191 @@
             </div>
           </div>
         </div>
-        <div style="margin-top:1.35rem;">
-          <a class="btn btn-ghost" href="voices/">Watch All 6 Video Samples →</a>
+        <div style="margin-top:1.5rem;" class="reveal">
+          <a class="btn btn-glass" href="voices/">Watch All 7 Video Samples →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt has-bg-texture" style="--bg-img:url('../images/history-mics.jpg');--bg-op:0.09;">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">Selected Credits</div>
+          <h2 class="section-title">Major Clients Include</h2>
+        </div>
+        <div class="logo-grid reveal">
+          <div class="logo-tile dark-bg"><img src="assets/images/classic/logo-playstation.jpg" alt="PlayStation" loading="lazy" /></div>
+          <div class="logo-tile logo-tile-xbox" aria-label="Xbox">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" fill="#107C10"/>
+              <path d="M6.3 6.2c2.1.6 4 2.1 5.7 3.8 1.7-1.7 3.6-3.2 5.7-3.8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M5.2 16.9c1.6-3.2 3.8-5.9 6.8-8.2 3 2.3 5.2 5 6.8 8.2" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span>XBOX</span>
+          </div>
+          <div class="logo-tile dark-bg"><img src="assets/images/classic/logo-gm.jpg" alt="General Motors" loading="lazy" /></div>
+          <div class="logo-tile logo-tile-hd" aria-label="The Home Depot">
+            <small>THE</small>HOME<br />DEPOT
+          </div>
+          <div class="logo-tile"><img src="assets/images/classic/logo-benjamin-moore.jpg" alt="Benjamin Moore" loading="lazy" /></div>
+          <div class="logo-tile"><img src="assets/images/classic/logo-zellers.jpg" alt="Zellers" loading="lazy" /></div>
+          <div class="logo-tile"><img src="assets/images/classic/logo-country-style.jpg" alt="Country Style" loading="lazy" /></div>
+          <div class="logo-tile"><img src="assets/images/classic/logo-toymax.jpg" alt="Toymax" loading="lazy" /></div>
+          <div class="logo-tile logo-tile-brand" aria-label="SouthPeak Games">
+            <svg width="46" height="18" viewBox="0 0 46 18" fill="none" aria-hidden="true">
+              <path d="M2 16L13 4L20 11L29 2L44 16H2Z" fill="#e2ae50" fill-opacity="0.9"/>
+            </svg>
+            <div class="brand-main caps">SouthPeak</div>
+            <div class="brand-sub">Games</div>
+          </div>
+          <div class="logo-tile logo-tile-brand" aria-label="TopWare Interactive">
+            <div class="brand-main caps">TopWare</div>
+            <div class="brand-sub">Interactive</div>
+          </div>
+          <div class="logo-tile logo-tile-brand" aria-label="The Dark Eye: Drakensang">
+            <div class="brand-main" style="color:#f5cb78;">Drakensang</div>
+            <div class="brand-sub">The Dark Eye · THQ</div>
+          </div>
+          <div class="logo-tile logo-tile-brand" aria-label="Two Worlds II">
+            <div class="brand-main" style="color:#a7f3d0;">Two Worlds II</div>
+            <div class="brand-sub">Xbox · RPG</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section has-bg-texture" style="--bg-img:url('../images/booth-card.jpg');--bg-op:0.1;">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">Casting Menu</div>
+          <h2 class="section-title">One Voice. A Small Town of Characters.</h2>
+          <p class="section-lead">From deadpan corporate polish to laser-toting cartoon mayhem — pick your flavor.</p>
+        </div>
+        <div class="range-grid reveal">
+          <div class="range-card">
+            <span class="range-emoji" aria-hidden="true">⚡</span>
+            <h3>Hard Sell &amp; Retail Punch</h3>
+            <p>High-energy spots that stop thumb-scrolls and move product — without sounding like a screaming car lot.</p>
+          </div>
+          <div class="range-card">
+            <span class="range-emoji" aria-hidden="true">☕</span>
+            <h3>Warm Conversational</h3>
+            <p>Real, approachable, trustworthy reads for national brands, radio, and everyday storytelling.</p>
+          </div>
+          <div class="range-card">
+            <span class="range-emoji" aria-hidden="true">🎮</span>
+            <h3>Gaming &amp; Epic Villains</h3>
+            <p>Gravelly warriors, unhinged wizards, and memorable NPCs — proven across PlayStation, Xbox 360 &amp; PC titles.</p>
+          </div>
+          <div class="range-card">
+            <span class="range-emoji" aria-hidden="true">🎭</span>
+            <h3>Cartoon &amp; Comedy Chaos</h3>
+            <p>Rubber-faced vocal flexibility for animation, toys, mascots, and spots that make producers laugh mid-take.</p>
+          </div>
+          <div class="range-card">
+            <span class="range-emoji" aria-hidden="true">🎙️</span>
+            <h3>Narration &amp; Corporate</h3>
+            <p>Crisp, authoritative clarity for explainers, documentaries, e-learning, and brand films.</p>
+          </div>
+          <div class="range-card">
+            <span class="range-emoji" aria-hidden="true">🎬</span>
+            <h3>Promo &amp; Event Voice</h3>
+            <p>Big-room sweep, trailer tension, and snappy timing that gives every broadcast moment instant lift.</p>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="section section-alt">
       <div class="container">
-        <div class="section-label">Selected Credits</div>
-        <h2 class="section-title">Major Clients Include</h2>
-        <div class="client-grid">
-          <div class="client-pill">PlayStation<span>Interactive / Gaming</span></div>
-          <div class="client-pill">Xbox 360<span>Interactive / Gaming</span></div>
-          <div class="client-pill">General Motors<span>Automotive</span></div>
-          <div class="client-pill">The Home Depot<span>Retail</span></div>
-          <div class="client-pill">Benjamin Moore<span>National Brand</span></div>
-          <div class="client-pill">Zellers<span>Retail</span></div>
-          <div class="client-pill">Country Style<span>Commercial Spot</span></div>
-          <div class="client-pill">Toymax<span>Consumer / Toy</span></div>
-          <div class="client-pill">TopWare Interactive<span>Video Games</span></div>
-          <div class="client-pill">SouthPeak Games<span>Video Games</span></div>
-          <div class="client-pill">The Dark Eye: Drakensang<span>PC DVD / THQ</span></div>
-          <div class="client-pill">Two Worlds II<span>Xbox 360</span></div>
+        <div class="roulette-card reveal has-bg-texture" style="--bg-img:url('../images/voices-card.jpg');">
+          <div class="section-label">Interactive Booth Toy</div>
+          <h2 class="section-title" style="margin-bottom:0.25rem;">Spin the Casting Booth</h2>
+          <p style="color:var(--text-muted);margin:0;font-size:0.95rem;">Need inspiration for your next audition? Roll a completely unhinged booth direction:</p>
+          <div class="roulette-prompt" data-roulette-prompt>“Give me classic movie-trailer gravel… with a cheeky raised eyebrow.”</div>
+          <button class="btn btn-primary" type="button" data-roulette-btn>🎲 Spin Another Direction</button>
         </div>
       </div>
     </section>
 
-    <section class="section" id="book">
+    <section class="section">
       <div class="container">
-        <div class="section-label">Let's Get Started!</div>
-        <h2 class="section-title">Tell Me About Your Project</h2>
-        <p class="section-lead">Send your script details, deadline, or audition request right here — or call <a href="tel:9056301225">905-630-1225</a>.</p>
-        <div class="form-shell">
-          <iframe title="Voiceover Project Inquiry Form" src="https://docs.google.com/forms/d/e/1FAIpQLSfiaOR57oGdkB_xwvV6b6dVtw3uYlak2yKOoX4JbJ4eGzjkMg/viewform?embedded=true" loading="lazy">Loading…</iframe>
+        <div class="reveal">
+          <div class="section-label">Broadcast Specs</div>
+          <h2 class="section-title">Studio Ready. Zero Technical Headaches.</h2>
+        </div>
+        <div class="spec-grid reveal">
+          <div class="spec-tile">
+            <strong>Custom Acoustic Booth</strong>
+            <span>Treated vocal space for clean, dry, broadcast-ready audio</span>
+          </div>
+          <div class="spec-tile">
+            <strong>Remote Live Direction</strong>
+            <span>Hop in live via Zoom or your preferred session link</span>
+          </div>
+          <div class="spec-tile">
+            <strong>Pro File Delivery</strong>
+            <span>WAV or high-bitrate MP3, edited and ready for your mix</span>
+          </div>
+          <div class="spec-tile">
+            <strong>Fast Turnaround</strong>
+            <span>Same-day &amp; 24-hour delivery available for tight deadlines</span>
+          </div>
+        </div>
+        <div class="ai-policy reveal">
+          <span><strong>100% Real Human Voice Policy:</strong> No AI cloning, synthetic training, or voice-model ingestion permitted without explicit written agreement and licensing.</span>
+          <button class="copy-email-btn" type="button" data-copy-email="ken@kenmorgan.com">📋 Copy ken@kenmorgan.com</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="book">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">Let's Get Started!</div>
+          <h2 class="section-title">Tell Me About Your Project</h2>
+          <p class="section-lead">Send your script details, deadline, or audition request right here — or call <a href="tel:9056301225">905-630-1225</a>.</p>
+        </div>
+        <div class="studio-form-card reveal">
+          <form data-web3form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="f49c102d-c402-40bc-9cdf-d592be34ce68" />
+            <input type="hidden" name="subject" value="New Voiceover Inquiry — kenmorgan.com" />
+            <input type="hidden" name="from_name" value="Ken Morgan Voiceover Website" />
+            <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
+            <div class="studio-form-grid">
+              <div class="field">
+                <label for="home-name">Your Name *</label>
+                <input id="home-name" name="name" type="text" required placeholder="Jane Producer" />
+              </div>
+              <div class="field">
+                <label for="home-email">Email *</label>
+                <input id="home-email" name="email" type="email" required placeholder="jane@studio.com" />
+              </div>
+              <div class="field">
+                <label for="home-phone">Phone (Optional)</label>
+                <input id="home-phone" name="phone" type="tel" placeholder="905-555-0199" />
+              </div>
+              <div class="field">
+                <label for="home-type">Project Type</label>
+                <select id="home-type" name="project_type">
+                  <option value="Commercial (TV / Radio / Web)">Commercial (TV / Radio / Web)</option>
+                  <option value="Character / Animation / Gaming">Character / Animation / Gaming</option>
+                  <option value="Narration / Corporate / Explainer">Narration / Corporate / Explainer</option>
+                  <option value="Custom Audition Request">Custom Audition Request</option>
+                  <option value="Other / Just Saying Hi">Other / Just Saying Hi</option>
+                </select>
+              </div>
+              <div class="field field-full">
+                <label for="home-msg">Project Details / Deadline *</label>
+                <textarea id="home-msg" name="message" required placeholder="Tell me about the script, vibe, target voice, and deadline…"></textarea>
+              </div>
+              <div class="field-full">
+                <button class="btn btn-primary" type="submit">Send Inquiry to Ken →</button>
+                <div class="form-status" data-form-status role="status" aria-live="polite"></div>
+                <p class="form-note">Direct inbox delivery to ken@kenmorgan.com — no third-party ad networks, no spam.</p>
+              </div>
+            </div>
+          </form>
         </div>
       </div>
     </section>
