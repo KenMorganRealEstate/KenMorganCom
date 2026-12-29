@@ -1697,3 +1697,12 @@ img { max-width: 100%; display: block; }
   .briefs-feature-band { grid-template-columns: 1fr; text-align: center; }
   .briefs-feature-img { max-width: 240px; margin: 0 auto; }
 }
+
+/* Keep compact subpage heroes cleanly spaced beneath .oops-bar */
+.hero-compact.hero-with-oops {
+  min-height: 46vh;
+  padding: 4rem 0 3.25rem;
+}
+@media (max-width: 780px) {
+  .hero-compact.hero-with-oops { min-height: auto; padding: 2.75rem 0 2.75rem; }
+}
